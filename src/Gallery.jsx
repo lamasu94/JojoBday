@@ -2,21 +2,21 @@ import { useState } from 'react'
 
 
 const rowOnePhotos = [
-  { src: 'public/assets/photo1.jpeg', w: 220, h: 280 },
-  { src: 'public/assets/photo2.jpeg', w: 260, h: 200 },
-  { src: 'public/assets/photo3.jpeg', w: 200, h: 260 },
-  { src: 'public/assets/photo4.jpeg', w: 280, h: 220 },
-  { src: 'public/assets/photo5.jpeg', w: 220, h: 220 },
-  { src: 'public/assets/photo6.jpeg', w: 240, h: 300 },
+  { src: '/assets/photo1.jpeg', w: 220, h: 280 },
+  { src: '/assets/photo2.jpeg', w: 260, h: 200 },
+  { src: '/assets/photo3.jpeg', w: 200, h: 260 },
+  { src: '/assets/photo4.jpeg', w: 280, h: 220 },
+  { src: '/assets/photo5.jpeg', w: 220, h: 220 },
+  { src: '/assets/photo6.jpeg', w: 240, h: 300 },
 ]
 
 const rowTwoPhotos = [
-  { src: 'public/assets/photo7.jpeg', w: 240, h: 200 },
-  { src: 'public/assets/photo13.jpeg', w: 200, h: 260 },
-  { src: 'public/assets/photo9.jpeg', w: 280, h: 240 },
-  { src: 'public/assets/photo10.jpeg', w: 220, h: 280 },
-  { src: 'public/assets/photo11.jpeg', w: 260, h: 220 },
-  { src: 'public/assets/photo12.jpeg', w: 200, h: 240 },
+  { src: '/assets/photo7.jpeg', w: 240, h: 200 },
+  { src: '/assets/photo13.jpeg', w: 200, h: 260 },
+  { src: '/assets/photo9.jpeg', w: 280, h: 240 },
+  { src: '/assets/photo10.jpeg', w: 220, h: 280 },
+  { src: '/assets/photo11.jpeg', w: 260, h: 220 },
+  { src: '/assets/photo12.jpeg', w: 200, h: 240 },
 ]
 
 function TapeRow({ photos, direction, speedSeconds }) {

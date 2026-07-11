@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
 
-const PHOTO_SRC = 'public/assets/photo8.jpeg'
+const PHOTO_SRC = '/assets/photo8.jpeg'
 
 export default function Hero() {
   const [loaded, setLoaded] = useState(false)

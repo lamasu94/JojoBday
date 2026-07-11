@@ -1,11 +1,11 @@
 
 const destinations = [
-  { src: 'public/assets/photo15.png', place: 'Paris', rotate: -6, offset: 0 },
-  { src: 'public/assets/photo17.png', place: 'Tuscany', rotate: 4, offset: 40 },
-  { src: 'public/assets/photo18.png', place: 'Santorini', rotate: -3, offset: -10 },
-  { src: 'public/assets/photo20.png', place: 'Scotland', rotate: 7, offset: 20 },
-  { src: 'public/assets/photo19.png', place: 'Bali', rotate: -8, offset: -20 },
-  { src: 'public/assets/photo16.png', place: 'New York', rotate: 3, offset: 30 },
+  { src: '/assets/photo15.png', place: 'Paris', rotate: -6, offset: 0 },
+  { src: '/assets/photo17.png', place: 'Tuscany', rotate: 4, offset: 40 },
+  { src: '/assets/photo18.png', place: 'Santorini', rotate: -3, offset: -10 },
+  { src: '/assets/photo20.png', place: 'Scotland', rotate: 7, offset: 20 },
+  { src: '/assets/photo19.png', place: 'Bali', rotate: -8, offset: -20 },
+  { src: '/assets/photo16.png', place: 'New York', rotate: 3, offset: 30 },
 ]
 
 export default function FutureTravels() {
